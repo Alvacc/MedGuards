@@ -1134,7 +1134,6 @@ def evaluate_correction_keywords(prefix_file, counters, sample_num=None,
     rouge = rouge_scorer.RougeScorer(['rouge1', 'rouge2', 'rougeL'], use_stemmer=True)
     bleurt_model = bleurtscore.BleurtScorer(checkpoint="BLEURT-20")
 
-    # 各种分数
     rouge_scores = []
     refs = []
     hyps = []

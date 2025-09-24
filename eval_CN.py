@@ -86,7 +86,7 @@ class NLGMetrics:
         for ref, pred in zip(references, predictions):
             ref_seg = ' '.join(jieba.cut(ref))
             pred_seg = ' '.join(jieba.cut(pred))
-            # ref_seg = ' '.join(list(ref))  # 字粒度
+            # ref_seg = ' '.join(list(ref))
             # pred_seg = ' '.join(list(pred))
 
             scores_zh = self.rouge_zh.get_scores(pred_seg, ref_seg)[0]
