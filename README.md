@@ -23,3 +23,7 @@ For model running, the commandline is:
 ```commandline
 python Doubao_MedGuards.py
 ```
+
+## Keywords Extraction
+
+For new datasets, we also provide a script to extract the keywords for KPCS metric calculation as shown by extract_keywords.py.
